@@ -1,0 +1,13 @@
+[project]
+name = "antigravity-chinese-docs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "lxml>=6.0.2",
+    "markdownify>=1.2.2",
+    "playwright>=1.57.0",
+    "requests>=2.32.5",
+]
